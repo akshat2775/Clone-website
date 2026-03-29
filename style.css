@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#page1{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #EFEAE3;
+    position: relative;
+    padding: 0 2vw;
+
+}
+
+nav{
+    width: 100%;
+    padding: 2vw 0vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-part2{
+    display: flex;
+    align-items: center;
+    gap: 1vh;
+}
+
+.nav-part2 h4{
+    padding: 10px 20px;
+    border: 1px solid #8a8a8a89;
+    border-radius: 50px;
+    font-weight: 500;
+    color: black;
+    font-size: 18px;   
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-part2 h4::after{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    left: 0;
+    bottom: -100%;
+    border-radius: 50px;
+    transition: all ease 0.3s;
+    z-index: -1;
+    
+}
+
+.nav-part2 h4:hover::after{
+    bottom: 0;
+}
+.nav-part2 h4:hover{
+    color: white;
+    z-index: 2;
+}
+
+#centre{
+    height: 65vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-bottom: 1px solid #0000003c;
+    padding-bottom: 2.5vw;
+}
+#left{
+    width: 25vw;
+    line-height: 1.8vw;
+    font-size: 1.5vw
+}
+#centre h1{
+    font-size: 10vw;
+    text-align: right;
+    line-height: 8vw;
+}
+
+#page1 video{
+    width: 100%;
+    margin-top: 4VW;
+    border-radius: 30px;
+}
+
+#page2{
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 8%;
+    background-color: #EFEAE3;
+    position: relative;
+    padding: 0 2vw;
+}
+#moving-text{
+    white-space: nowrap;
+    overflow-x: hidden;
+}
+.con{
+    white-space: nowrap;
+    display: inline-block;
+animation-name: move;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+#moving-text h1{
+    font-size: 8vw;
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: middle;
+    
+}
+
+#gola{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: red;
+    display: inline-block;
+    margin: 1vw 2vw; /* Adds spacing between text and dot */
+    vertical-align: middle;
+}
+@keyframes move {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+#page2-bottom{
+    padding-top: 15%;
+    width: 100%;
+    height: 90%;
+
+}
+
+#page2-bottom h1{
+    font-size: 55px;
+    width: 700px;
+    margin-left: 30px;
+    line-height: 4vw;
+    z-index: 8;
+    position: relative;
+}
+
+#bottom-part2{
+    margin-left: 65%;
+    font-size: 22px;
+    width: 400px;
+    position: relative;
+    z-index: 9;
+}
+
+#bottom-part2 img{
+
+
+    margin-bottom: -200px;
+    border-radius: 10px;
+    width: 400px;
+    height: 200px;
+    position: relative;
+    top: -250px;
+}
+
+#page2 #gooey{
+    height: 30vw;
+    width: 30vw;
+    position: absolute;
+    top: 60%;
+    left:18%;
+    border-radius: 50%;
+    background:linear-gradient(to top right,#fe320a,#fe320a);
+    filter: blur(10px);
+    z-index: 0;
+    animation-name: gooey;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+@keyframes gooey {
+    from{
+        transform: translate(10%,-10%) skew(0);
+    }
+    to{
+        transform: translate(-10%,10%) skew(-12deg);
+    }
+    
+}
+#page3 {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #EFEAE3;
+    padding: 15vw 0;
+}
+
+.elem {
+    height: 100px;
+    width: 100%;
+    position: relative;
+    border-bottom: 1px solid #38383864;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 0 2vw;
+}
+
+.elem h2 {
+    font-size: 3vw;
+    position: relative;
+    z-index: 9;
+}
+
+.elem .overlay {
+    height: 100%;
+    width: 100%;
+    background-color: orange;
+    position: absolute;
+    left: 0;
+    top: -100%;
+    transition: all ease 0.25s;
+}
+
+.elem:hover .overlay {
+    top: 0;
+}
