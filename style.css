@@ -7,7 +7,10 @@
 html,body{
     height: 100%;
     width: 100%;
+    font-family: sans-serif;
 }
+
+/* ================= PAGE 1 ================= */
 
 #page1{
     min-height: 100vh;
@@ -15,20 +18,24 @@ html,body{
     background-color: #EFEAE3;
     position: relative;
     padding: 0 2vw;
-
 }
 
 nav{
     width: 100%;
-    padding: 2vw 0vw;
+    padding: 2vw 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
+
+nav img{
+    width: 120px;
+}
+
 .nav-part2{
     display: flex;
     align-items: center;
-    gap: 1vh;
+    gap: 10px;
 }
 
 .nav-part2 h4{
@@ -37,9 +44,10 @@ nav{
     border-radius: 50px;
     font-weight: 500;
     color: black;
-    font-size: 18px;   
+    font-size: 16px;   
     position: relative;
     overflow: hidden;
+    cursor: pointer;
 }
 
 .nav-part2 h4::after{
@@ -53,7 +61,6 @@ nav{
     border-radius: 50px;
     transition: all ease 0.3s;
     z-index: -1;
-    
 }
 
 .nav-part2 h4:hover::after{
@@ -64,30 +71,37 @@ nav{
     z-index: 2;
 }
 
+/* HERO SECTION */
 #centre{
-    height: 65vh;
+    min-height: 65vh;
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
     border-bottom: 1px solid #0000003c;
     padding-bottom: 2.5vw;
+    gap: 20px;
 }
+
 #left{
-    width: 25vw;
-    line-height: 1.8vw;
-    font-size: 1.5vw
+    width: 30%;
+    line-height: 1.6;
+    font-size: 1.2vw;
 }
+
 #centre h1{
-    font-size: 10vw;
+    font-size: 9vw;
     text-align: right;
     line-height: 8vw;
 }
 
+/* VIDEO */
 #page1 video{
     width: 100%;
-    margin-top: 4VW;
+    margin-top: 4vw;
     border-radius: 30px;
 }
+
+/* ================= PAGE 2 ================= */
 
 #page2{
     min-height: 100vh;
@@ -97,36 +111,34 @@ nav{
     position: relative;
     padding: 0 2vw;
 }
+
+/* MOVING TEXT */
 #moving-text{
     white-space: nowrap;
     overflow-x: hidden;
 }
+
 .con{
-    white-space: nowrap;
     display: inline-block;
-animation-name: move;
-    animation-duration: 10s;
-    animation-iteration-count: infinite;
-    animation-timing-function: linear;
+    animation: move 10s linear infinite;
 }
 
 #moving-text h1{
-    font-size: 8vw;
+    font-size: 6vw;
     display: inline-block;
-    white-space: nowrap;
     vertical-align: middle;
-    
 }
 
 #gola{
-    height: 50px;
-    width: 50px;
+    height: 40px;
+    width: 40px;
     border-radius: 50%;
     background-color: red;
     display: inline-block;
-    margin: 1vw 2vw; /* Adds spacing between text and dot */
+    margin: 0 20px;
     vertical-align: middle;
 }
+
 @keyframes move {
     from {
         transform: translateX(0);
@@ -135,56 +147,45 @@ animation-name: move;
         transform: translateX(-100%);
     }
 }
-#page2-bottom{
-    padding-top: 15%;
-    width: 100%;
-    height: 90%;
 
+/* TEXT SECTION */
+#page2-bottom{
+    padding-top: 10%;
+    width: 100%;
 }
 
 #page2-bottom h1{
-    font-size: 55px;
-    width: 700px;
-    margin-left: 30px;
-    line-height: 4vw;
-    z-index: 8;
-    position: relative;
+    font-size: 3vw;
+    width: 60%;
+    line-height: 1.4;
 }
 
+/* RIGHT CONTENT */
 #bottom-part2{
-    margin-left: 65%;
-    font-size: 22px;
-    width: 400px;
-    position: relative;
-    z-index: 9;
+    margin-top: 40px;
+    width: 30%;
+    margin-left: auto;
+    font-size: 1.2vw;
 }
 
 #bottom-part2 img{
-
-
-    margin-bottom: -200px;
+    width: 100%;
     border-radius: 10px;
-    width: 400px;
-    height: 200px;
-    position: relative;
-    top: -250px;
+    margin-bottom: 20px;
 }
 
+/* GOOEY */
 #page2 #gooey{
-    height: 30vw;
-    width: 30vw;
+    height: 25vw;
+    width: 25vw;
     position: absolute;
     top: 60%;
-    left:18%;
+    left: 20%;
     border-radius: 50%;
-    background:linear-gradient(to top right,#fe320a,#fe320a);
-    filter: blur(10px);
+    background: linear-gradient(to top right,#fe320a,#fe320a);
+    filter: blur(20px);
     z-index: 0;
-    animation-name: gooey;
-    animation-duration: 6s;
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
-    animation-timing-function: linear;
+    animation: gooey 6s infinite alternate linear;
 }
 
 @keyframes gooey {
@@ -194,29 +195,30 @@ animation-name: move;
     to{
         transform: translate(-10%,10%) skew(-12deg);
     }
-    
 }
+
+/* ================= PAGE 3 ================= */
+
 #page3 {
     min-height: 100vh;
     width: 100%;
     background-color: #EFEAE3;
-    padding: 15vw 0;
+    padding: 10vw 0;
 }
 
 .elem {
     height: 100px;
     width: 100%;
-    position: relative;
     border-bottom: 1px solid #38383864;
-    overflow: hidden;
     display: flex;
     align-items: center;
     padding: 0 2vw;
+    position: relative;
+    overflow: hidden;
 }
 
 .elem h2 {
-    font-size: 3vw;
-    position: relative;
+    font-size: 2vw;
     z-index: 9;
 }
 
@@ -225,11 +227,73 @@ animation-name: move;
     width: 100%;
     background-color: orange;
     position: absolute;
-    left: 0;
     top: -100%;
+    left: 0;
     transition: all ease 0.25s;
 }
 
 .elem:hover .overlay {
     top: 0;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-part2{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* HERO */
+    #centre{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #left{
+        width: 100%;
+        font-size: 4vw;
+    }
+
+    #centre h1{
+        font-size: 12vw;
+        line-height: 11vw;
+        text-align: left;
+    }
+
+    #page1 video{
+        border-radius: 15px;
+    }
+
+    /* PAGE 2 */
+    #page2-bottom h1{
+        font-size: 6vw;
+        width: 100%;
+    }
+
+    #bottom-part2{
+        width: 100%;
+        margin-left: 0;
+        font-size: 4vw;
+    }
+
+    #bottom-part2 img{
+        width: 100%;
+        height: auto;
+    }
+
+    #moving-text h1{
+        font-size: 10vw;
+    }
+
+    /* PAGE 3 */
+    .elem h2{
+        font-size: 6vw;
+    }
 }
